@@ -21,8 +21,8 @@ export default defineConfig({
   },
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Red Hat Display",
+      provider: fontProviders.google(),
       cssVariable: "--font-redhatdisplay",
       weights: [400, 500, 700, 900],
       styles: ["normal"],
