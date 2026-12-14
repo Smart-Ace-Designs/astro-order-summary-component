@@ -10,4 +10,6 @@
   --color-theme-blue-700: hsl(245, 75%, 52%);
   --color-theme-blue-950: hsl(223, 47%, 23%);
   --color-theme-gray-600: hsl(224, 23%, 55%);
+
+  --shadow-theme-card: 0 15px 25px 0 hsla(245, 75%, 52%, 0.11);
 }
